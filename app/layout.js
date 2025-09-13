@@ -10,10 +10,10 @@ const roboto = Roboto({
 
 export const metadata = {
   title: {
-    template: '%s | Piotr Jura',
-    default: 'Piotr Jura'
+    template: '%s | Manoj Kumar',
+    default: 'Manoj Kumar'
   },
-  // description: 'Piotr Jura Portfolio',
+  // description: 'Manoj Kumar Portfolio',
 }
 
 export default function RootLayout({ children }) {
