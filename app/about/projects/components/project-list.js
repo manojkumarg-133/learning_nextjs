@@ -1,11 +1,14 @@
 import Card from "@/components/card"
+// 1. Import the db.json file directly.
+// The '@' alias points to your root directory.
+import db from '@/db.json'
 
 export default async function ProjectList() {
-  const response = await fetch(
-    'http://localhost:3001/repos',
-    // { cache: 'no-store' }
-  )
-  const repos = await response.json()
+  // 2. Get the 'repos' array directly from the imported JSON data.
+  // We assume your db.json file has a key named "repos".
+  const repos = db.repos
+
+  // 3. The 'fetch' call is completely removed!
 
   return (
     <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
